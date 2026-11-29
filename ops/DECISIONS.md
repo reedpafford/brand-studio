@@ -1,4 +1,6 @@
 # Decisions
+**The site is sidelined since 29 Nov 2026** (Reed: "There are no editors making ads, only me. so if the site is clutter, or speed reducing, token using, lets sideline it."). The rules below are the site's: how its own director, screens, credits and editors work. They are kept for work on the site itself and do not govern ads made by hand, whose rules are `.context/baselines/README.md` in the skopje workspace. Rule 6 (no paid call without Reed's approval; every one logged in `ops/SPEND.md`) holds everywhere.
+
 Every agent reads **Current rules** first, before each task. A newer decision always overrides an older one on the same topic. When a decision changes a rule, the Producer updates that line here and marks the old History line as superseded, with a pointer to what replaced it. If two rules seem to conflict and it's unclear which is newer, ask Reed rather than guess.
 
 ## Current rules (confirmed by Reed, 2026-10-27)
