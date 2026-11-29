@@ -1,14 +1,16 @@
 # Brand Studio
 
-Internal, brand-organised AI video studio for Reed's team. Videos are guided by a script or brief:
-Brief → Script → Breakdown → Storyboard → Clips → Review → Final cut. "Quick clip" (one-off generation) also exists, always inside a brand.
+Reed's AI video ads for his brands, made by hand: one chat per ad, working with him from a script to a finished cut.
+Only Reed makes ads; there are no editors. The site in this repo is sidelined (Reed, 29 Nov 2026: "There are no editors making ads, only me. so if the site is clutter, or speed reducing, token using, lets sideline it.").
 
-Read before any work: `ops/MISSION.md`, `ops/HANDOFF.md`, and the "Current rules" section at the top of `ops/DECISIONS.md` (stop at "## History"; grep the History for your topic, don't read it whole). Open `ops/AGENTS.md` when you need roles or the PR flow. Never read `ops/LOG.md` or `ops/SPEND.md` whole: tail or grep them.
-The live V6 lead's state is outside the repo, in the sanaa workspace: `.context/MAIN-HANDOFF.md` (current) and `.context/team/LEDGER.md` (history, append-only).
+- **Making an ad:** `.context/baselines/README.md` in the skopje workspace, the style's start file it names, and `docs/next/working-a-video.md` (how any video is worked with him). Nothing under `ops/` is about making an ad, except the hard rules below.
+- **The tools, the start files, shared memory, the spend records:** kept by one chat; its state is `.context/SITE-HANDOFF.md` in the skopje workspace.
+- **The site** (`server/`, `web/`) stays up because the tools send clips, draw sheets, keep files and show the spend through it. No new work on it unless Reed asks. Its mission, rules and roles are `ops/MISSION.md`, `ops/DECISIONS.md`, `ops/AGENTS.md` and `ops/NEXT.md`: read them only for work on the site itself. How it was left: `.context/SITE-PARKED.md` in the skopje workspace.
+- Never read `ops/LOG.md` or `ops/SPEND.md` whole: tail or grep them.
 
 ## Hard rules
-- Keys never go in code, commits, logs or chat. Server-side only.
-- No paid call (Replicate, Claude API) outside tests the Producer approved. Log every paid call in `ops/SPEND.md`.
-- Only the Release agent merges or deploys (until it exists, the Producer does).
-- Keep it small: see the budgets in `ops/AGENTS.md`. Prefer deleting code to adding it.
+- Keys never go in code, commits, logs or chat. They live in `.env.local` files and on the server.
+- No paid call without Reed's yes for that piece of work. Log every paid call in `ops/SPEND.md`, as its own PR into `next` (the only branch).
+- Nothing that restarts the site is merged while a chat is filming. Only the chat that keeps the tools merges anything but a spend row.
+- Keep it small. Prefer deleting to adding.
 - Plain language in anything Reed reads.
