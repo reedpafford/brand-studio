@@ -80,7 +80,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 ## 7. Filming
 
 - Everything is resumable: what has been made is never asked for, or paid for, twice.
-- A few clips at a time, not all at once, so a fault shows before the whole budget is spent on it.
+- The opening clip is made alone and looked at first, so a fault shows before the budget is spent on it. Then every clip that does not start from another clip's frame is sent at once, as fast as the service takes them (Reed, 25 Nov 2026: "Know the generation limit, and max it out (once agreed) because our biggest bottle neck is time right now").
 - Never restart or deploy the site while clips are being made.
 - A check never stops a run: note the fault and keep going. The run stops only when it needs him (a provider account is empty, the stop figure is reached).
 - Every paid step is written into `ops/SPEND.md` with his words of approval.
@@ -114,7 +114,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 ## 12. Put the lessons where they last
 
 - Bugs met on the way are fixed and noted, not worked around in silence.
-- What was learned goes into the site as a replacement of the line that was wrong, not as a new line beside it; one change, one reason, in a pull request he can read. Guides and rules change only with his approval.
+- What was learned on one video stays with that video. A lesson he says applies beyond it goes to the style's start folder, through the chat that keeps the tools, as a replacement of the line that was wrong, not as a new line beside it. Guides and rules change only with his approval.
 - The handoff file's "NOW" block is replaced on every update; a durable lesson goes to memory, once.
 - Say plainly what is proven on a real video and what is proven only on stand-ins.
 
