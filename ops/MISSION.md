@@ -1,4 +1,6 @@
 # Mission
+**Sidelined since 29 Nov 2026** (Reed: "There are no editors making ads, only me. so if the site is clutter, or speed reducing, token using, lets sideline it."). Only Reed makes ads, by hand in chats (`CLAUDE.md`). What follows is the mission the site was built toward, kept for the day it is picked up again; it does not govern the by-hand work.
+
 Let a small team make engaging brand videos fast, from a script or brief, with every brand's characters, screens and style loaded automatically.
 
 ## Outcome we judge by
