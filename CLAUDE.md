@@ -5,7 +5,8 @@ Only Reed makes ads; there are no editors. The site in this repo is sidelined (R
 
 - **Making an ad:** `.context/baselines/README.md` in the skopje workspace, the style's start file it names, and `docs/next/working-a-video.md` (how any video is worked with him). Nothing under `ops/` is about making an ad, except the hard rules below.
 - **The tools, the start files, shared memory, the spend records:** kept by one chat; its state is `.context/SITE-HANDOFF.md` in the skopje workspace.
-- **The site** (`server/`, `web/`) stays up because the tools send clips, draw sheets, keep files and show the spend through it. No new work on it unless Reed asks. Its mission, rules and roles are `ops/MISSION.md`, `ops/DECISIONS.md`, `ops/AGENTS.md` and `ops/NEXT.md`: read them only for work on the site itself. How it was left: `.context/SITE-PARKED.md` in the skopje workspace.
+- **Where things are made:** clips, sheets, pictures and songs go straight to Revana from the tools (since 30 Nov 2026; KIE is no longer used); voices are ElevenLabs on Reed's own plan. Each Revana charge is written by brand to `.context/direct-spend.jsonl` in the skopje workspace.
+- **The site** (`server/`, `web/`) stays up because HeyGen clips go through it and it stores the tools' pictures and voice samples. No new work on it unless Reed asks. Its mission, rules and roles are `ops/MISSION.md`, `ops/DECISIONS.md`, `ops/AGENTS.md` and `ops/NEXT.md`: read them only for work on the site itself. How it was left: `.context/SITE-PARKED.md` in the skopje workspace.
 - Never read `ops/LOG.md` or `ops/SPEND.md` whole: tail or grep them.
 
 ## Hard rules
