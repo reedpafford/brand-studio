@@ -28,7 +28,7 @@ Steps 3 and 4 can be skipped only when the same style, model and kind of scene h
 - Read everything he gave first: the script, the references, the earlier notes. Then ask only what cannot be worked out, all at once, each question with the answer you would pick.
 - A decision he has already made is never asked again.
 - His references are "loose creative guidance", not a template: "we can probably do better."
-- The script's words are final. Creative liberty is in the pictures, never in the lines.
+- The spoken lines are final. The script's scene directions are a starting point: stage each scene the way it would really happen, grounded and realistic, still dramatic, and say where you departed from the script. (Reed, 3 Dec 2026; on RP30: "This failure, if a result of the script directions, means you need to stray more from it.")
 
 ## 2. Learn the tools before using them
 
@@ -75,7 +75,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 - A person's picture is them on an ordinary day: their face large enough to read, their clothes for the story, nothing of any one scene on them.
 - Every prompt says what to take from each picture (the face and outfit from this one; the place and its light from that one, not its framing).
 - A voice that must stay the same is carried the same way: a few seconds of it from an earlier clip go with the later ones.
-- Casting is the one place Reed wants a say. Saved people are used only when he picks them.
+- Casting is the one place Reed wants a say. Each video's people are drawn new, with faces unlike the videos before it (30 Nov 2026: "we've used that mom and daughters face too many times, switch them up"); a saved person is used only when he picks them.
 
 ## 7. Filming
 
@@ -109,6 +109,9 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 - Sound follows the picture: a sound is loud when its cause is on screen, drops under speech, and stops when its cause stops.
 - A jump in time is shown, with a card in a quiet, well-set type.
 - Captions are small, the script's exact words, with the word being spoken picked out.
+- No dead space: the video starts on its first word, with no black or silent lead, and silences are trimmed through the whole cut (30 Nov 2026: "trim any deadspace in the opening seconds of the ads, and throughout the ads").
+- Where the video sends the viewer to the link, arrows point to it (asked on six of eight ads by 3 Dec 2026: "Add arrows directing to the link.").
+- An on-screen overlay (a news cutout, a transcription, a card) sits over the picture and never takes the whole screen ("I want the on screen overlays to just be overlays, not take up the whole actual screen.").
 - Look at the frames where each thing lands before delivering. Build the finish so it can be made again from the same clips for free.
 
 ## 12. Put the lessons where they last
@@ -120,7 +123,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 
 ## What never changes
 
-1. The script's words are final.
+1. The spoken lines are final.
 2. Nothing paid without his yes; every spend logged; the estimate honest.
 3. Small before big; one change at a time; replace, never stack.
 4. Direct the beat, not the adjective.
