@@ -13,7 +13,7 @@ This is that workflow, for any style or format. It is how an agent works a video
 | 3 | Prove it small | One short test (about 10 s), side by side when there is a choice | **He picks** |
 | 4 | Prove the hard part | The one thing most likely to fail, alone (RP5: four people in one scene) | **He says go** |
 | 5 | Plan the whole video and price it | Seconds, rate, total, a stop | **He OKs the price** |
-| 6 | Make the references | Each person, place and product as one picture | He sees them; casting is his say |
+| 6 | Make the references | Each person, place and product as one picture | He sees them with the plan; casting is his say |
 | 7 | Film | Nothing, unless a provider runs dry | |
 | 8 | Check every clip before he does | | |
 | 9 | Cut and deliver | The video on his Desktop, and what is still wrong with it | |
@@ -54,7 +54,8 @@ Steps 3 and 4 can be skipped only when the same style, model and kind of scene h
 - One clip is one scene in one place. Inside it: shots back to back, each with its size, where the camera is, who is in frame, one action, and the line with how it is said.
 - "Hook first" means the opening of the whole video, never every clip.
 - The price is built from seconds: seconds times the model's rate, extras named one by one. No padding. His expectation: about $3 to $5 of filming for 30 seconds. If the first figure is high, find out why before defending it.
-- Say the total and the figure at which you will stop. Nothing is spent before he says yes, and nothing past the stop without asking again.
+- Say the total and the figure at which you will stop. Nothing is spent before he says yes, except the people's pictures for that message, up to $1; nothing past the stop without asking again.
+- The plan, the price, each person's picture and each voice sample go to him in one message, so one reply settles all of them. Draw the pictures and design the voices while the plan is written. (Reed, 4 Dec 2026)
 
 ### The breakdown, step by step (the director's part)
 
