@@ -35,6 +35,11 @@ on:
 concurrency:
   group: deploy-next  # never queued behind or cancelling a live deploy
   cancel-in-progress: false
+# On a private repo the run's token reads pull requests only when asked to: the spend-only shortcut
+# below lists a pull request's files with it.
+permissions:
+  contents: read
+  pull-requests: read
 jobs:
   server:
     uses: ./.github/workflows/server.yml
