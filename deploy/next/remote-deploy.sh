@@ -165,6 +165,20 @@ main() {
   docker system df -v 2>/dev/null | head -70 || true
   docker ps -a --format '{{.Names}}\t{{.Status}}\t{{.Size}}' 2>/dev/null || true
   echo "::endgroup::"
+  # The retired old site's nightly backups go (Reed, 15 Dec 2026: "Yes"; about 25 GB that nothing
+  # pruned). Only what is inside ~/brand-studio/deploy/backups: its volumes, ~/old-production-snapshot,
+  # its code and deploy/.env all stay. What was there is listed in the log first.
+  old="$HOME/brand-studio/deploy/backups"
+  echo "::group::The retired old site's nightly backups"
+  big "$HOME/brand-studio" 10; big "$HOME/brand-studio/deploy" 10; big "$HOME/brand-studio-next/deploy" 8
+  if [ -d "$old" ] && [ -n "$(ls -A "$old" 2>/dev/null)" ]; then
+    ls -la "$old" | head -60 || true
+    find "$old" -mindepth 1 -maxdepth 1 -exec rm -rf {} + || as_root find "$old" -mindepth 1 -maxdepth 1 -exec rm -rf {} + || echo "::warning::Couldn't clear $old."
+  else
+    echo "Nothing in $old."
+  fi
+  df -h / || true
+  echo "::endgroup::"
   # A build needs room, and one that runs out takes the running site's last free space with it.
   free_gb=$(df -BG --output=avail / 2>/dev/null | tail -1 | tr -dc 0-9)
   if [ "${free_gb:-0}" -lt 12 ]; then
