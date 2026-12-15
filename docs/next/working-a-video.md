@@ -51,6 +51,7 @@ Steps 3 and 4 can be skipped only when the same style, model and kind of scene h
   - A threat looks at its target. A result has its cause in the shot. A life-saving action is one fast, committed move, shown once.
   - The product is shown as it really works, from its real picture.
   - The world around the people is alive: bystanders who go about their day, heads that turn.
+  - A narrated line gets a shot made for it; an earlier scene is used again only when the line calls back to that moment (Reed, 14 and 15 Dec 2026: "you can make new b-roll if needed that makes sense with the script"; "b-roll CAN be lifted from earlier scenes if its like a direct call back - it all depends on context of the script").
 - One clip is one event. Inside it: a shot for every beat, each with its size, where the camera is, who is in frame, one action, and the line with how it is said. The plan he is sent shows, for each event: whose eyes the viewer is in, the camera idea, and its shots in order.
 - "Hook first" means the opening of the whole video, never every clip. A hook opens on its action or its first word, with nothing before it (his note on four of the five 14 Dec first cuts: "less fluff and deadspace", "trimmed closer to action").
 - The price is built from seconds: seconds times the model's rate, extras named one by one. No padding. His expectation: about $3 to $5 of filming for 30 seconds. If the first figure is high, find out why before defending it.
@@ -102,6 +103,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 - Quote his notes in his words and number them. Each note is answered.
 - For each note find the cause in your own direction first: the reading of the script, then the references, then the prompt, then the model, then the edit. Do not blame a guide line for a beat that was directed badly.
 - Change only the clips the notes touch. Say which clips, why each, and the price; wait for his yes.
+- A faulty shot is replaced by a new short clip for that spot, never covered by slowing or stretching the shot beside it (Reed, 14 Dec 2026: "Instead of SLOWING CLIPS TO COVER FAULTS OF OTHERS, JUST MAKE ANOTHER CLIP").
 - A round replaces what it corrects. Keep the round before as a backup, never as a second set of instructions still in force.
 - RP5 took three rounds. Round one fixed what the scenes meant (the men must watch her; dread by cutting back to them). Round two fixed how big the acting was. Round three fixed the hooks and one action. Expect the same order: meaning, then size, then detail.
 
