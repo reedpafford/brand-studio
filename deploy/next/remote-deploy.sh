@@ -55,9 +55,13 @@ main() {
     echo "::error::Docker Compose $version is too old (2.24.4 or newer)."; exit 1
   fi
 
-  [ -d "$APP/.git" ] || git clone -q "$REPO" "$APP"
+  # The repo may be private: fetch with the run's own token (REPO_TOKEN), sent with this one
+  # command and never written to the checkout's config.
+  auth=()
+  [ -z "${REPO_TOKEN:-}" ] || auth=(-c "http.extraheader=Authorization: Basic $(printf 'x-access-token:%s' "$REPO_TOKEN" | base64 | tr -d '\n')")
+  [ -d "$APP/.git" ] || git ${auth[@]+"${auth[@]}"} clone -q "$REPO" "$APP"
   cd "$APP"
-  git fetch -q origin next && git reset -q --hard origin/next
+  git ${auth[@]+"${auth[@]}"} fetch -q origin next && git reset -q --hard origin/next
   cd deploy
 
   # The same address as live (its .env says which), on port 8443.
