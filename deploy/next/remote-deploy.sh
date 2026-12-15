@@ -155,6 +155,22 @@ main() {
   docker image prune -f || true
   docker builder prune -f --filter until=24h || true
   df -h / || true
+  # What fills the disk, in the deploy log (15 Dec 2026: 96 GB with 5 GB free, and the build died
+  # on "no space left on device"). Reads only; nothing is deleted here.
+  echo "::group::What fills the disk"
+  big() { as_root timeout 120 du -xh --max-depth=1 "$1" 2>/dev/null | sort -h | tail -"${2:-12}" || true; }
+  big / 15; big /var/lib 8; big /var/lib/docker 10; big /var/lib/containerd 6; big "$HOME" 12; big /root 8; big /var/log 6; big /tmp 5
+  as_root sh -c 'ls -S /var/lib/docker/containers/*/*-json.log 2>/dev/null | head -5 | xargs -r du -h' || true
+  journalctl --disk-usage 2>/dev/null || true
+  docker system df -v 2>/dev/null | head -70 || true
+  docker ps -a --format '{{.Names}}\t{{.Status}}\t{{.Size}}' 2>/dev/null || true
+  echo "::endgroup::"
+  # A build needs room, and one that runs out takes the running site's last free space with it.
+  free_gb=$(df -BG --output=avail / 2>/dev/null | tail -1 | tr -dc 0-9)
+  if [ "${free_gb:-0}" -lt 12 ]; then
+    echo "::error::Not deployed: only ${free_gb:-?} GB free on the server (a build needs about 12). Nothing was changed. See 'What fills the disk' above."
+    exit 1
+  fi
   docker run --rm -v "$PWD/next/Caddyfile:/etc/caddy/Caddyfile:ro" caddy:2 \
     caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile >/dev/null \
     || { echo "::error::deploy/next/Caddyfile doesn't validate. The test site was left as it was."; exit 1; }
