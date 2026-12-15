@@ -88,7 +88,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 
 ## 8. Check every clip before he does
 
-- Look at every clip (a frame a second) and listen to it (the words heard against the words planned) before anything is shown.
+- Look at every clip and listen to it (the words heard against the words planned) before anything is shown. A clip with action is looked at four frames a second (`STEP=0.25 python3 review.py <clip>`), not one: a frame a second shows what is in a clip, not how it plays (PGRP66: it hid people walking past the action, a slow pull, and people who react and then stand still; five of that ad's six rounds). Of every shot ask: what caused it, and is anyone just standing there?
 - Remake only real faults: a wrong word, a wrong person, the product working wrongly, the action not happening. Never a remake for taste. "Finish, don't polish."
 - A small fault that is left is written down and told to him with the delivery. It is not remade without him.
 
