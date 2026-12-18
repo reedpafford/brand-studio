@@ -6,6 +6,11 @@ on:
 # Each part saves only the times it measured (--clean-durations), so the four join without
 # overwriting each other. To refresh: gh run download <run id> -p 'durations-*' -D /tmp/d, then
 # jq -S -s add /tmp/d/*/.test_durations > server/.test_durations (new tests count as average).
+# On a private repo the run's token reads pull requests only when asked to: the spend-only shortcut
+# below lists a pull request's files with it.
+permissions:
+  contents: read
+  pull-requests: read
 jobs:
   lint:
     runs-on: ubuntu-latest

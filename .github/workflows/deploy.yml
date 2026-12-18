@@ -18,6 +18,10 @@ on:
 concurrency:
   group: deploy
   cancel-in-progress: false
+# The checks this calls ask to read pull requests (see server.yml); a caller must allow it.
+permissions:
+  contents: read
+  pull-requests: read
 jobs:
   server:
     uses: ./.github/workflows/server.yml

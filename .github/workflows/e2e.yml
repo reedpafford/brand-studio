@@ -2,6 +2,11 @@ name: e2e
 on:
   pull_request:
   workflow_call:  # on main, deploy.yml runs this before deploying
+# On a private repo the run's token reads pull requests only when asked to: the spend-only shortcut
+# below lists a pull request's files with it.
+permissions:
+  contents: read
+  pull-requests: read
 jobs:
   browser-tests:
     runs-on: ubuntu-latest
