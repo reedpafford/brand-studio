@@ -11,7 +11,7 @@ Only Reed makes ads; there are no editors. The site in this repo is sidelined (R
 
 ## Hard rules
 - Keys never go in code, commits, logs or chat. They live in `.env.local` files and on the server.
-- No paid call without Reed's yes for that piece of work. Log every paid call in `ops/SPEND.md`, as its own PR into `next` (the only branch).
+- No paid call without Reed's yes for that piece of work. Before his yes, only casting pictures, recorded voice samples and watching his reference, up to $1 together. Log every paid call in `ops/SPEND.md`, as its own PR into `next` (the only branch).
 - Nothing that restarts the site is merged while a chat is filming. Only the chat that keeps the tools merges anything but a spend row.
 - Keep it small. Prefer deleting to adding.
 - Plain language in anything Reed reads.
