@@ -2,7 +2,7 @@
 
 Reed, 13 Nov 2026, after Movie Ad 1 (RP5): "what we just made, and the flow of how we made it was perfect." And: "the workflow we worked on to make RP5, can you save that ... The thinking and workflow should not be specific to the movie style ... So that hypothetically if i came to you with any type of video we could work through it like that - and you will never drift from that workflow."
 
-This is that workflow, for any style or format. It is how an agent works a video with Reed from a script to a finished cut. It is not a style guide: what a style looks like stays in its guide. Where this file and a style guide differ on how the pictures look, the guide wins; on how the work is done, this file wins.
+This is that workflow, for any style or format. It is how an agent works a video with Reed from a script to a finished cut. It is not a style guide: what a style looks like stays in its guide. Where a style's start file is more specific than this file, the start file wins; on how the pictures look, the style guide wins. The hard rules in `CLAUDE.md` always hold.
 
 ## The order of work
 
@@ -55,8 +55,8 @@ Steps 3 and 4 can be skipped only when the same style, model and kind of scene h
 - One clip is one event. Inside it: a shot for every beat, each with its size, where the camera is, who is in frame, one action, and the line with how it is said. The plan he is sent shows, for each event: whose eyes the viewer is in, the camera idea, and its shots in order.
 - "Hook first" means the opening of the whole video, never every clip. A hook opens on its action or its first word, with nothing before it, and its first shot is written with that action already happening: a hand already coming down on the table, never a person at a table who then slams it (his note on four of the five 14 Dec first cuts: "less fluff and deadspace", "trimmed closer to action").
 - The price is built from seconds: seconds times the model's rate, extras named one by one. No padding. His expectation: about $3 to $5 of filming for 30 seconds. If the first figure is high, find out why before defending it.
-- Say the total and the figure at which you will stop. Nothing is spent before he says yes, except the people's pictures for that message, up to $1; nothing past the stop without asking again.
-- The plan, the price, each person's picture and each voice sample go to him in one message, so one reply settles all of them. Draw the pictures and design the voices while the plan is written. (Reed, 4 Dec 2026)
+- Say the total and the figure at which you will stop. Before his yes, only casting pictures, recorded voice samples and watching his reference, up to $1 together; nothing past the stop without asking again.
+- The plan, the price, each person's picture and a sample of each recorded voice go to him in one message, so one reply settles all of them. A HappyWan voice is described in words and gets no sample. Draw the pictures while the plan is written. (Reed, 4 Dec 2026)
 
 ### The breakdown, step by step (the director's part)
 
@@ -91,12 +91,12 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 
 - Look at every clip and listen to it (the words heard against the words planned) before anything is shown. A clip with action is looked at four frames a second (`STEP=0.25 python3 review.py <clip>`), not one: a frame a second shows what is in a clip, not how it plays (PGRP66: it hid people walking past the action, a slow pull, and people who react and then stand still; five of that ad's six rounds). Of every shot ask: what caused it, and is anyone just standing there?
 - Remake only real faults: a wrong word, a wrong person, the product working wrongly, the action not happening. Never a remake for taste. "Finish, don't polish."
-- A small fault that is left is written down and told to him with the delivery. It is not remade without him.
+- Once the cut is together, film a pickup clip without asking, inside the stop, only for a glaring fault that cannot ship: the product (giant, floating, broken), continuity (a wrong face) or a wrong scripted word. For a missing story beat, a small fault or a taste upgrade, deliver Cut 1, say what it is, and ask him with a price.
 
 ## 9. Deliver
 
 - The cut goes to his Desktop, named so he can find it, with the earlier cut kept.
-- With it: what it cost against the stop, what is known to be wrong, and what could not be checked. (An agent can measure sound but not hear it; say so.)
+- With it: what it cost against the stop, what is known to be wrong, and what could not be checked.
 
 ## 10. A round of notes
 
