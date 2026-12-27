@@ -112,7 +112,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 - Sound follows the picture: a sound is loud when its cause is on screen, drops under speech, and stops when its cause stops.
 - A jump in time is shown as words laid over the picture, never a card on black, in every style that lays text over its clips, in a font that fits the story and is big enough to see (Reed, 6 Dec 2026: "No cards, just text overlay (like movies)").
 - Captions are small, the script's exact words, with the word being spoken picked out.
-- No dead space: the video starts on its first word, with no black or silent lead, silences are trimmed through the whole cut, and a shot ends the moment the viewer has understood it (30 Nov 2026: "trim any deadspace in the opening seconds of the ads, and throughout the ads").
+- No dead space: open on the first word or action, and cut pauses where nothing changes in picture or sound. A silent beat that is still telling the story stays until its change has landed and the person has reacted, then cut. (30 Nov 2026: "trim any deadspace in the opening seconds of the ads, and throughout the ads"; 27 Dec 2026, for scripts with more visual storytelling: the editor "has kinda been tight as far as cutting moments like that".)
 - Where the video sends the viewer to the link, arrows point to it (asked on six of eight ads by 3 Dec 2026: "Add arrows directing to the link.").
 - An on-screen overlay (a news cutout, a transcription, a card) sits over the picture and never takes the whole screen ("I want the on screen overlays to just be overlays, not take up the whole actual screen.").
 - Look at the frames where each thing lands before delivering. Build the finish so it can be made again from the same clips for free.
