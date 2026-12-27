@@ -12,12 +12,12 @@ This is that workflow, for any style or format. It is how an agent works a video
 | 2 | Learn the tools before using them | What the model's own guide says, and what changes from what we do now | |
 | 3 | Prove it small | One short test (about 10 s), side by side when there is a choice | **He picks** |
 | 4 | Prove the hard part | The one thing most likely to fail, alone (RP5: four people in one scene) | **He says go** |
-| 5 | Plan the whole video and price it | Seconds, rate, total, a stop | **He OKs the price** |
+| 5 | Plan the whole video and price it | Seconds, rate, total, the safety net | **He OKs the plan and price** |
 | 6 | Make the references | Each person, place and product as one picture | He sees them with the plan; casting is his say |
 | 7 | Film | Nothing, unless a provider runs dry | |
 | 8 | Check every clip before he does | | |
 | 9 | Cut and deliver | The video on his Desktop, and what is still wrong with it | |
-| 10 | A round of notes | "These clips change, this is the price" | **He OKs the round** |
+| 10 | A round of notes | "These clips change, this is the price" | **His notes are the OK, unless one needs a choice** |
 | 11 | Finish in the edit | The finished versions | |
 | 12 | Put the lessons where they last | What changed on the site and in the notes | |
 
@@ -55,7 +55,7 @@ Steps 3 and 4 can be skipped only when the same style, model and kind of scene h
 - One clip is one event. Inside it: a shot for every beat, each with its size, where the camera is, who is in frame, one action, and the line with how it is said. The plan he is sent shows, for each event: whose eyes the viewer is in, the camera idea, and its shots in order.
 - "Hook first" means the opening of the whole video, never every clip. A hook opens on its action or its first word, with nothing before it, and its first shot is written with that action already happening: a hand already coming down on the table, never a person at a table who then slams it (his note on four of the five 14 Dec first cuts: "less fluff and deadspace", "trimmed closer to action").
 - The price is built from seconds: seconds times the model's rate, extras named one by one. No padding. His expectation: about $3 to $5 of filming for 30 seconds. If the first figure is high, find out why before defending it.
-- Say the total and the figure at which you will stop. Before his yes, only casting pictures, recorded voice samples and watching his reference, up to $1 together; nothing past the stop without asking again.
+- Say the total you expect (the quote) and the safety net: $50 per ad in all, unless he names another figure (a batch names its own; an ad already in progress keeps its agreed stop). Nothing is filmed before his yes to the plan and price. Casting pictures, place pictures, voice samples and watching references need no yes: report the cost. If spend passes the quote, tell him and keep going; ask before passing the safety net. (Reed, 27 Dec 2026: "just being aware of the price is better with like a true safety net or warning of like $50".)
 - The plan, the price, each person's picture and a sample of each recorded voice go to him in one message, so one reply settles all of them. A HappyWan voice is described in words and gets no sample. Draw the pictures while the plan is written. (Reed, 4 Dec 2026)
 
 ### The breakdown, step by step (the director's part)
@@ -84,25 +84,25 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 - Everything is resumable: what has been made is never asked for, or paid for, twice.
 - The opening clip is made alone and looked at first, so a fault shows before the budget is spent on it. Then every clip that does not start from another clip's frame is sent at once, as fast as the service takes them (Reed, 25 Nov 2026: "Know the generation limit, and max it out (once agreed) because our biggest bottle neck is time right now").
 - Never restart or deploy the site while clips are being made.
-- A check never stops a run: note the fault and keep going. The run stops only when it needs him (a provider account is empty, the stop figure is reached).
+- A check never stops a run: note the fault and keep going. The run stops only when it needs him (a provider account is empty, the safety net is reached).
 - Every paid step is written into `ops/SPEND.md` with his words of approval.
 
 ## 8. Check every clip before he does
 
 - Look at every clip and listen to it (the words heard against the words planned) before anything is shown. A clip with action is looked at four frames a second (`STEP=0.25 python3 review.py <clip>`), not one: a frame a second shows what is in a clip, not how it plays (PGRP66: it hid people walking past the action, a slow pull, and people who react and then stand still; five of that ad's six rounds). Of every shot ask: what caused it, and is anyone just standing there?
 - Remake only real faults: a wrong word, a wrong person, the product working wrongly, the action not happening. Never a remake for taste. "Finish, don't polish."
-- Once the cut is together, film a pickup clip without asking, inside the stop, only for a glaring fault that cannot ship: the product (giant, floating, broken), continuity (a wrong face) or a wrong scripted word. For a missing story beat, a small fault or a taste upgrade, deliver Cut 1, say what it is, and ask him with a price.
+- Once the cut is together, film a pickup clip without asking, inside the safety net, only for a glaring fault that cannot ship: the product (giant, floating, broken), continuity (a wrong face) or a wrong scripted word. For a missing story beat, a small fault or a taste upgrade, deliver Cut 1, say what it is, and ask him with a price.
 
 ## 9. Deliver
 
 - The cut goes to his Desktop, named so he can find it, with the earlier cut kept.
-- With it: what it cost against the stop, what is known to be wrong, and what could not be checked.
+- With it: what it cost against the quote and the safety net, what is known to be wrong, and what could not be checked.
 
 ## 10. A round of notes
 
 - Quote his notes in his words and number them. Each note is answered.
 - For each note find the cause in your own direction first: the reading of the script, then the references, then the prompt, then the model, then the edit. Do not blame a guide line for a beat that was directed badly.
-- Change only the clips the notes touch. Say which clips, why each, and the price; wait for his yes.
+- Change only the clips the notes touch. If he names the change, say which clips, why each, and the price, then film. Ask first only if the note is open to more than one reading, it needs a new person, place or spoken line, it means refilming clips he did not mention, he asked for a price or options, or it would pass the safety net.
 - A faulty shot is replaced by a new short clip for that spot, never covered by slowing or stretching the shot beside it (Reed, 14 Dec 2026: "Instead of SLOWING CLIPS TO COVER FAULTS OF OTHERS, JUST MAKE ANOTHER CLIP").
 - A round replaces what it corrects. Keep the round before as a backup, never as a second set of instructions still in force.
 - RP5 took three rounds. Round one fixed what the scenes meant (the men must watch her; dread by cutting back to them). Round two fixed how big the acting was. Round three fixed the hooks and one action. Expect the same order: meaning, then size, then detail.
@@ -127,7 +127,7 @@ This is the thinking that turned RP5's script into clips. It is the same for any
 ## What never changes
 
 1. The spoken lines are final.
-2. Nothing paid without his yes; every spend logged; the estimate honest.
+2. Nothing filmed without his yes to the plan and price; every spend logged; the estimate honest.
 3. Small before big; one change at a time; replace, never stack.
 4. Direct the beat, not the adjective.
 5. References carry consistency.
